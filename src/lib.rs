@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-alpm-hooks — ALPM hook runner inspired by Arch Linux pacman hooks.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-alpm-hooks — ALPM hook runner SigmaOS-native component
 //!
 //! Arch runs executables from `/etc/pacman.d/hooks/` before and after package
 //! transactions. This crate models that mechanism: hooks declare when they run
