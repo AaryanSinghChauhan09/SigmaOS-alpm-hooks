@@ -8,7 +8,7 @@
 //! Principles: single responsibility, fail-fast, defensive parsing, stable API.
 
 use std::fmt;
-use std::io::{self, Read};
+use std::io::Read;
 
 /// Errors produced while parsing hook input or running hooks.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -94,9 +94,12 @@ pub struct Hook {
     pub args: Vec<String>,
 }
 
+pub mod hookfile;
+
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::io;
 
     #[test]
     fn parse_pre_transaction_with_packages() {
@@ -130,7 +133,7 @@ mod tests {
         struct Bad;
         impl Read for Bad {
             fn read(&mut self, _buf: &mut [u8]) -> io::Result<usize> {
-                Err(io::Error::new(io::ErrorKind::Other, "boom"))
+                Err(io::Error::other("boom"))
             }
         }
         assert!(matches!(HookInput::read_from(Bad), Err(HookError::Io(_))));
