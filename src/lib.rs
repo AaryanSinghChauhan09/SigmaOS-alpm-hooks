@@ -107,7 +107,10 @@ mod tests {
 
     #[test]
     fn parse_rejects_unknown_op() {
-        assert_eq!(HookInput::parse("Bogus\nfoo\n"), Err(HookError::MalformedInput));
+        assert_eq!(
+            HookInput::parse("Bogus\nfoo\n"),
+            Err(HookError::MalformedInput)
+        );
     }
 
     #[test]
