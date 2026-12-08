@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-alpm-hooks — pacman hook tool.
 //!
 //! Commands:
