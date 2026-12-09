@@ -3,7 +3,7 @@ name = "SigmaOS-alpm-hooks"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin."
 upstream = []
 
 [contract]
