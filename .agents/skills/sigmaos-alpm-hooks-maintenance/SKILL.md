@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alpm-hooks-maintenance
-description: Maintain SigmaOS-alpm-hooks (system): Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin.
+description: "Maintain SigmaOS-alpm-hooks (system): Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin."
 ---
 
 # SigmaOS-alpm-hooks Maintenance & Parity Skill
