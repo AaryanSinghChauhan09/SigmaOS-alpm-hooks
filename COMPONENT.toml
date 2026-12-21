@@ -7,7 +7,7 @@ description = "Arch runs executables from `/etc/pacman.d/hooks/` before and afte
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-alpm-hooks"]
 depends_on = []
 
 [maturity]
