@@ -4,7 +4,7 @@ Arch runs executables from `/etc/pacman.d/hooks/` before and after package trans
 
 ## Overview
 
-`SigmaOS-alpm-hooks` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-alpm-hooks` — Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
