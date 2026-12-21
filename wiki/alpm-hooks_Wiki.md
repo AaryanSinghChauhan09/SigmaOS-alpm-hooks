@@ -4,7 +4,7 @@ Arch runs executables from `/etc/pacman.d/hooks/` before and after package trans
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-alpm-hooks`
 - **Maturity:** Implemented
 - **Language:** rust
 
