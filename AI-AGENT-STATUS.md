@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-alpm-hooks
 - **Description:** Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin.
-- **Implementation:** Rust — 4 source file(s), ~599 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 4 source file(s), ~599 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
